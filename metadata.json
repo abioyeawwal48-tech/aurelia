@@ -1,0 +1,6 @@
+{
+  "name": "Threadline Atelier",
+  "description": "Bespoke clothing manufacturing and garment requirements workspace for apparel brands, pattern makers, and production buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
